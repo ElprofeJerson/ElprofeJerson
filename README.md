@@ -1,16 +1,24 @@
-## Hi there 👋
+# Jerson Santiago Ortega Bonfante
+### El Profe Jerson · Docencia, investigación e innovación
 
-<!--
-**ElprofeJerson/ElprofeJerson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy profesor universitario e investigador. Mi trabajo conecta la innovación pública, la gobernanza territorial y la educación con el uso práctico de la tecnología.
 
-Here are some ideas to get you started:
+En este espacio comparto recursos académicos y proyectos de aprendizaje sobre inteligencia artificial aplicada.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Áreas de trabajo
+
+- **Docencia y educación:** recursos didácticos, formación universitaria y entornos virtuales de aprendizaje.
+- **Investigación e innovación pública:** gestión del conocimiento y gobernanza territorial.
+- **Inteligencia artificial aplicada:** exploración de herramientas y creación de recursos educativos.
+- **Gestión de proyectos y finanzas públicas:** materiales para el aprendizaje y la reflexión académica.
+
+## Proyectos destacados
+
+| Proyecto | Qué encontrarás | Acceso |
+| --- | --- | --- |
+| **Mistral AI: qué es y sus usos** | Página educativa introductoria sobre inteligencia artificial. | [Ver página](https://elprofejerson.github.io/mistral-web/) · [Ver código](https://github.com/ElprofeJerson/mistral-web) |
+| **Recursos académicos — El Profe Jerson** | Documentos sobre ESAPlab y simulación del conflicto presupuestal. | [Consultar materiales](https://github.com/ElprofeJerson/Mi-web-El-Profe-Jerson) |
+
+## Propósito de este portafolio
+
+Acercar el conocimiento a estudiantes, docentes y personas interesadas en aprender, investigar y crear soluciones con tecnología.
