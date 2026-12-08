@@ -1,5 +1,7 @@
-# Jerson Santiago Ortega Bonfante
-### El Profe Jerson · Docencia, investigación e innovación
+# El Profe Jerson\_Ortega
+### Docencia, investigación e innovación pública
+
+**Jerson Santiago Ortega Bonfante**
 
 Soy profesor universitario e investigador. Mi trabajo conecta la innovación pública, la gobernanza territorial y la educación con el uso práctico de la tecnología.
 
